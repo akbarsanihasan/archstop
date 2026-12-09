@@ -2,7 +2,7 @@
 
 clear
 
-core=(tmux fzf btop trash-cli)
+core=(tmux fzf btop trash-cli fastfetch)
 apps=(foot firefox chromium vlc flameshot)
 dependencies=(
 	vlc-plugins-all

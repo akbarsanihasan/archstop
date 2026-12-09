@@ -29,7 +29,7 @@ EnumerateGroupBackwardKeys=
 # 0=Shift_L
 
 [Hotkey/EnumerateGroupForwardKeys]
-0=Alt+Super+Alt_L
+0=Alt+Super+Alt_R
 
 [Hotkey/PrevPage]
 0=Control+P
